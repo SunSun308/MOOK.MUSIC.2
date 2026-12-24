@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Cake | ร้านเค้กโฮมเมด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-icon">🍰</span><span>Sweet Cake<small>BAKED WITH LOVE</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+  <nav id="nav">
+    <a class="active" href="#home">หน้าแรก</a><a href="#menu">เมนูเค้ก</a><a href="#about">เกี่ยวกับเรา</a><a href="#contact">ติดต่อเรา</a><a href="admin.html">หน้าแอดมิน</a>
+  </nav>
+  <button class="cart-button" id="cartButton">🛒 ตะกร้า <b id="cartCount">0</b></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">HOMEMADE BAKERY · FRESH EVERY DAY</span>
+    <h1>เติมความหวาน<br>ให้ทุกวันพิเศษ <em>♡</em></h1>
+    <p>เค้กโฮมเมดอบสดใหม่ ใช้วัตถุดิบคุณภาพดี<br>ทำด้วยความใส่ใจในทุกชิ้น</p>
+    <a class="primary-btn" href="#menu">เลือกชมเมนู <span>→</span></a>
+    <div class="hero-note"><span>✦</span> สดใหม่ทุกวัน · ทำด้วยใจทุกออเดอร์</div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-circle"></div>
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="เค้กสตรอว์เบอร์รี">
+    <div class="floating-label">Made with<br><b>LOVE ♡</b></div>
+  </div>
+</section>
+
+<section class="features">
+  <div><span>🍓</span><p><b>วัตถุดิบคุณภาพ</b><small>คัดสรรสิ่งที่ดีที่สุด</small></p></div>
+  <div><span>🎂</span><p><b>อบสดใหม่ทุกวัน</b><small>ไม่ค้างสต็อก</small></p></div>
+  <div><span>💗</span><p><b>ใส่ใจทุกรายละเอียด</b><small>ความสุขในทุกคำ</small></p></div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-heading">
+    <div><span class="eyebrow">OUR SWEET MENU</span><h2>เค้กแสนอร่อย <em>♡</em></h2><p>เลือกความหวานที่ใช่สำหรับคุณ</p></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="all">ทั้งหมด</button>
+      <button class="filter" data-category="cake">เค้ก</button>
+      <button class="filter" data-category="cheese">ชีสเค้ก</button>
+      <button class="filter" data-category="roll">โรลเค้ก</button>
+      <button class="filter" data-category="chocolate">ช็อกโกแลต</button>
+      <button class="filter" data-category="fruit">ผลไม้</button>
+    </div>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-photo"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85" alt="บรรยากาศการทำขนม"></div>
+  <div class="about-copy"><span class="eyebrow">A LITTLE STORY</span><h2>ความสุขก้อนเล็ก<br>ที่อบด้วยหัวใจ</h2><p>Sweet Cake เริ่มต้นจากความรักในการทำขนม เราตั้งใจทำเค้กทุกชิ้นให้เป็นช่วงเวลาดี ๆ ของคุณ ไม่ว่าจะเป็นวันธรรมดาหรือวันสำคัญ</p><a href="#contact" class="text-link">รู้จักเรามากขึ้น →</a></div>
+</section>
+
+<section class="contact-section" id="contact">
+  <span class="eyebrow">COME SAY HELLO</span><h2>มีวันพิเศษให้เราอบเค้กไหม?</h2><p>สอบถามหรือสั่งเค้กได้ที่ช่องทางด้านล่าง</p>
+  <div class="contact-links"><a href="https://www.facebook.com/" target="_blank">Facebook</a><a href="https://www.instagram.com/" target="_blank">Instagram</a><a href="mailto:hello@sweetcake.example">Email</a></div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-icon">🍰</span><span>Sweet Cake<small>BAKED WITH LOVE</small></span></a><p>© 2026 Sweet Cake. Made with love ♡ · <a href="admin.html" style="color:#f9e9ec">เข้าสู่ระบบแอดมิน</a></p></footer>
+
+<div class="cart-panel" id="cartPanel" aria-hidden="true">
+  <div class="cart-header"><h2>ตะกร้าของคุณ 🧁</h2><button id="closeCart">✕</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty-cart">ยังไม่มีสินค้าในตะกร้า</p></div>
+  <div class="cart-total"><span>ยอดรวม</span><b id="cartTotal">฿0</b></div>
+  <button class="checkout-btn" id="checkout">ดำเนินการชำระเงิน</button>
+  <small class="cart-hint">คำนวณยอดรวมและเงินทอนอัตโนมัติ (ชำระเงินสดจำลอง)</small>
+</div>
+<div class="overlay" id="overlay"></div>
+<div class="checkout-modal" id="checkoutModal" aria-hidden="true">
+  <div class="checkout-box checkout-wide">
+    <button class="modal-close" id="closeCheckout" aria-label="ปิด">✕</button>
+    <span class="eyebrow">SWEET CAKE CHECKOUT</span>
+    <h2>ยืนยันคำสั่งซื้อ 🧁</h2>
+    <div id="checkoutSummary"></div>
+    <div class="checkout-grand"><span>ยอดที่ต้องชำระ</span><b id="checkoutGrand">฿0</b></div>
+    <div class="form-grid">
+      <div><label for="customerName">ชื่อ-นามสกุล *</label><input id="customerName" type="text" placeholder="ชื่อผู้รับสินค้า" required></div>
+      <div><label for="customerPhone">เบอร์โทรศัพท์ *</label><input id="customerPhone" type="tel" placeholder="08xxxxxxxx" required></div>
+    </div>
+    <label for="customerAddress">ที่อยู่จัดส่ง *</label>
+    <textarea id="customerAddress" rows="3" placeholder="บ้านเลขที่ ถนน ตำบล/แขวง อำเภอ/เขต จังหวัด รหัสไปรษณีย์"></textarea>
+    <label for="deliveryNote">หมายเหตุถึงร้าน (ถ้ามี)</label>
+    <input id="deliveryNote" type="text" placeholder="เช่น เขียนข้อความบนหน้าเค้ก">
+    <label>วิธีชำระเงิน *</label>
+    <div class="payment-options">
+      <label class="payment-choice"><input type="radio" name="paymentMethod" value="promptpay" checked> โอนผ่าน PromptPay / QR</label>
+      <label class="payment-choice"><input type="radio" name="paymentMethod" value="cod"> เก็บเงินปลายทาง (COD)</label>
+    </div>
+    <div class="qr-payment" id="qrPayment">
+      <h3>สแกน QR เพื่อชำระเงิน</h3>
+      <img src="assets/promptpay-qr.webp" alt="PromptPay QR Code" class="promptpay-image">
+      <p>ยอดที่ต้องโอน: <b id="qrAmount">฿0</b></p>
+      <p class="qr-warning">QR นี้เป็นภาพที่ร้านให้มา กรุณาตรวจสอบชื่อผู้รับเงินและยอดก่อนยืนยันทุกครั้ง</p>
+      <label for="paymentSlip">แนบสลิป (ถ้ามี)</label><input id="paymentSlip" type="file" accept="image/*">
+    </div>
+    <div class="cod-note" id="codNote" hidden>ชำระเงินกับพนักงานขนส่งเมื่อได้รับสินค้า</div>
+    <button class="checkout-btn" id="confirmOrder">ยืนยันคำสั่งซื้อ</button>
+    <p class="payment-note">เว็บไซต์ตัวอย่าง: คำสั่งซื้อจะถูกบันทึกในเบราว์เซอร์นี้ และแอดมินดูได้จากอุปกรณ์/เบราว์เซอร์เดียวกัน</p>
+  </div>
+</div>
+<div class="customer-tools">
+  <button id="openCustomerChat" class="chat-fab">💬 แชทกับร้าน</button>
+</div>
+<div class="customer-chat" id="customerChat" hidden>
+  <div class="chat-head"><b>แชทกับ Sweet Cake</b><button id="closeCustomerChat">✕</button></div>
+  <div class="chat-sub" id="customerChatOrder">เลือกเลขที่คำสั่งซื้อหลังสั่งสินค้า</div>
+  <div class="chat-messages" id="customerChatMessages"></div>
+  <div class="chat-compose"><input id="customerChatInput" placeholder="พิมพ์ข้อความ..."><button id="sendCustomerChat">ส่ง</button></div>
+</div>
+<div class="receipt-modal" id="receiptModal" hidden>
+ <div class="receipt-card"><button class="modal-close" id="closeReceipt">✕</button>
+ <div id="receiptContent"></div>
+ <div class="receipt-actions"><button class="checkout-btn" id="printReceipt">พิมพ์ / บันทึก PDF</button><button class="add-btn" id="receiptDone">ปิด</button></div>
+ </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
